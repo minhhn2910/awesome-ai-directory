@@ -118,6 +118,7 @@ Free (or open‑source/local) options you can start using immediately:
 - 🌙 **Moonshot AI (Kimi) Open Platform** — Kimi API with long context and tool calling for building apps in the Moonshot ecosystem. ([website](https://platform.moonshot.cn/), [docs](https://platform.moonshot.cn/docs/guide/start-using-kimi-api))
 - ☁️ **Together AI** — Full-stack platform offering model APIs plus fine-tuning and GPU compute. ([website](https://www.together.ai/), [fine-tuning](https://www.together.ai/fine-tuning))
 - 🎆 **Fireworks AI** — Model API + managed fine-tuning for popular open model families. ([website](https://fireworks.ai), [fine-tuning](https://fireworks.ai/blog/fine-tune-launch))
+- 🔀 **GrexLabs** — OpenAI-compatible gateway for 304 models from 25 labs; 21 keyless free models, no card or signup. ([website](https://grexlabs.in), [docs](https://grexlabs.in/docs))
 
 ### 🧠 Agentic & GenAI App Frameworks
 
