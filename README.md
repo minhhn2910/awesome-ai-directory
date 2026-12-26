@@ -102,6 +102,7 @@ Free (or open‑source/local) options you can start using immediately:
 - 🖥️ **LM Studio** — Desktop app to run local LLMs and host OpenAI‑compatible endpoints. ([website](https://lmstudio.ai))
 - 🧩 **ComfyUI** — Free, open workflow UI for Stable Diffusion. ([website](https://comfyui.org), [github](https://github.com/comfyanonymous/ComfyUI))
 - 🧩 **Automatic1111 WebUI** — Popular open‑source Stable Diffusion web UI. ([github](https://github.com/AUTOMATIC1111/stable-diffusion-webui))
+- 🆓 **Shuka Planet (数卡星球)** — Free price comparison and troubleshooting guides for AI subscriptions (ChatGPT Plus, Claude, Gemini); the operator's own offers are labelled separately. ([website](https://shukaplanet.com/))
 
 ### 📚 Learning Resources (Users)
 
