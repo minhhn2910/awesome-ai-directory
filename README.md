@@ -78,6 +78,7 @@ Legend: **🆓 free / free tier** · **💲 paid** · **🧩 open‑source**
 - 🧩 **Stable Diffusion (ecosystem)** — Open image generation models with many UIs and workflows. (**🧩🆓**) ([website](https://stability.ai), [github](https://github.com/Stability-AI/stablediffusion))
 - 🧠 **ComfyUI** — Node‑based workflow builder for Stable Diffusion pipelines. (**🧩🆓**) ([website](https://comfyui.org), [github](https://github.com/comfyanonymous/ComfyUI))
 - 🎬 **Runway** — Generative video tools for editing and text‑to‑video. (**🆓/💲**) ([website](https://runwayml.com))
+- 🎬 **LobbyClip** — Turn two photos of friends, couples or pets into short duo AI videos without a subscription. (**💲**) ([website](https://www.lobbyclip.com/))
 - 🟧 **CapCut** — Popular video editor with AI features (captions, effects, templates). (**🆓/💲**) ([website](https://www.capcut.com))
 - 🧑‍🏫 **Synthesia** — Create presenter‑style videos from scripts and templates. (**💲**) ([website](https://www.synthesia.io))
 
