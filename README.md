@@ -50,6 +50,7 @@ Legend: **🆓 free / free tier** · **💲 paid** · **🧩 open‑source**
 - 🐳 **DeepSeek Chat** — Fast, capable Chinese + English chat assistant with strong coding/reasoning. (**🆓**) ([website](https://chat.deepseek.com), [company](https://www.deepseek.com/en/))
 - 🟣 **Qwen Chat** — Alibaba’s Qwen assistant for chat, docs, and multimodal tasks. (**🆓**) ([website](https://qwen.ai/qwenchat))
 - 🟡 **Kimi** — Moonshot AI’s assistant focused on long documents, research, and office tasks. (**🆓/💲**) ([website](https://www.kimi.com/en), [Moonshot](https://www.moonshot.ai/))
+- 🤖 **Seb AI** — Free AI chat with no sign-up; free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4 and S4.1, and an API with tools and reasoning supported; models trained by Seb AI Inc. (**🆓/💲**) ([website](https://sebaioffical.lovable.app))
 
 ### 🔎 Search & Research
 
