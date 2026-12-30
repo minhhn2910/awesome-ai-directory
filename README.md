@@ -56,6 +56,7 @@ Legend: **🆓 free / free tier** · **💲 paid** · **🧩 open‑source**
 - 🧾 **Perplexity** — Answer engine that cites sources and supports research‑style workflows. (**🆓/💲**) ([website](https://www.perplexity.ai))
 - 📚 **Elicit** — Research assistant for literature review, paper discovery, and evidence extraction. (**🆓/💲**) ([website](https://elicit.com))
 - 🧠 **Consensus** — Research search that summarizes and cites scientific findings. (**🆓/💲**) ([website](https://consensus.app))
+- 🔎 **Altworthy MCP** — Find alternatives to Big Tech apps and compare ownership, prices and licenses with dated sources. (**🆓**) ([website](https://altworthy.com/agents), [GitHub](https://github.com/robertkeus/altworthy-mcp))
 
 ### ⚡ General Automation & Productivity
 
